@@ -1,0 +1,47 @@
+{
+  "day": 190,
+  "date": "2026-12-15",
+  "blog_id": "89971589186",
+  "handle": "rogowski-coil-optical-ct-mv-retrofit-pakistan-2026-flexible-current-sensor-accuracy-class-wapda-pepco-metering-panel-buyer-guide",
+  "title": "Rogowski Coil & Optical CT Price Pakistan 2026 — Flexible Current Sensor vs Toroidal CT, MV Bus Retrofit Without Disconnection, Accuracy Class, WAPDA/PEPCO Metering Panel Buyer Guide",
+  "summary_html": "<p>Complete Pakistan buyer guide to Rogowski coil and optical CT technology for 11 kV MV panel retrofits. Covers accuracy class 0.5/0.2S comparison, secondary integrator requirements, bus-bar retrofit without de-energisation, WAPDA/PEPCO metering acceptance, PKR price ranges (PKR 8,000–90,000 per coil), and 7 field failure modes seen on Pakistan industrial sites. Updated December 2026.</p>",
+  "tags": ["rogowski coil", "optical CT", "flexible current transformer", "MV retrofit", "11kV metering", "Pakistan 2026", "IEC 61869-10", "WAPDA metering", "ISO 50001 sub-metering", "instrument transformer"],
+  "author": "CNC Electric Pakistan",
+  "cluster": "HV/MV Metering & Instrument Transformers",
+  "cluster_day": "2/3",
+  "shopify_push_status": "PENDING — blocked HTTP 403 from cloud IP",
+  "v6_preflight": "COMPLETE",
+  "v7_link_verification": "COMPLETE — 5/5 valid",
+  "internal_links": [
+    {
+      "href": "/blogs/guides/current-transformer-voltage-transformer-ct-vt-price-pakistan-2026-class-0-2-0-5-metering-5p10-5p20-protection-burden-va-wapda-nepra-revenue-metering-buyer-guide",
+      "text": "CT & VT Accuracy Class Guide",
+      "source_day": "DAY-189",
+      "status": "VALID"
+    },
+    {
+      "href": "/blogs/guides/numerical-protection-relay-price-pakistan-2026-overcurrent-earth-fault-differential-distance-mv-hv-buyer-guide",
+      "text": "Numerical Protection Relay Secondary Injection Testing",
+      "source_day": "DAY-85",
+      "status": "VALID"
+    },
+    {
+      "href": "/blogs/guides/vcb-vacuum-circuit-breaker-rmu-price-pakistan-2026-11kv-mv-switchgear-indoor-buyer-guide",
+      "text": "VCB & RMU 11 kV MV Switchgear Price Pakistan 2026",
+      "source_day": "DAY-79",
+      "status": "VALID"
+    },
+    {
+      "href": "/blogs/guides/energy-management-system-ems-iso-50001-pakistan-2026-neeca-energy-audit-smart-metering-sub-metering-wapda-tariff-buyer-guide",
+      "text": "ISO 50001 Energy Management System & Sub-Metering Pakistan 2026",
+      "source_day": "DAY-153",
+      "status": "VALID"
+    },
+    {
+      "href": "/blogs/guides/power-quality-disturbance-recorder-pakistan-2026-voltage-sag-swell-iec-61000-4-30-class-a-wapda-tariff-penalty-scada-buyer-guide",
+      "text": "Power Quality Recorder Pakistan 2026",
+      "source_day": "DAY-154",
+      "status": "VALID"
+    }
+  ]
+}
