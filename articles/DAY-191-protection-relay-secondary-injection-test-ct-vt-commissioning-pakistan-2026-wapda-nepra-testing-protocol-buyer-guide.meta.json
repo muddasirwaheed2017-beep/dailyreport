@@ -1,0 +1,24 @@
+{
+  "day": 191,
+  "date": "2026-12-16",
+  "handle": "protection-relay-secondary-injection-test-ct-vt-commissioning-pakistan-2026-wapda-nepra-testing-protocol-buyer-guide",
+  "blog_id": "89971589186",
+  "title": "Protection Relay Secondary Injection Test & CT/VT Commissioning Pakistan 2026 — WAPDA/NEPRA Testing Protocol, Omicron CMC 356 vs Megger MPRT, 7 Failure Modes, PKR Price Guide",
+  "summary_html": "Complete buyer guide to protection relay secondary injection testing & CT/VT commissioning in Pakistan 2026. Covers test equipment PKR prices (Omicron CMC 356 PKR 3.8M–4.6M, Megger MPRT PKR 2.2M–3.1M, portable sets from PKR 320K), full IDMT/differential/distance relay testing procedure, WAPDA/NEPRA O&M acceptance report requirements, CT excitation and ratio commissioning steps, 7 Pakistan-specific failure modes (counterfeit test sets, CT open-circuit arc, harmonic restraint blocking, SOTF omission, trip MCB trip, phase-sequence reversal), 10-point commissioning checklist, and 5 specification mistakes to avoid.",
+  "tags": ["Protection Relay Testing", "Secondary Injection", "CT Commissioning", "VT Commissioning", "WAPDA", "NEPRA", "Pakistan 2026", "Omicron CMC 356", "Megger MPRT", "Electrical Testing"],
+  "schema_types": ["Article", "FAQPage"],
+  "faq_count": 6,
+  "word_count_estimate": 3900,
+  "internal_links": [
+    {"href": "/blogs/guides/current-transformer-voltage-transformer-ct-vt-price-pakistan-2026-class-0-2-0-5-metering-5p10-5p20-protection-burden-va-wapda-nepra-revenue-metering-buyer-guide", "text": "CT & VT buyer guide", "corpus_day": 189, "verified": true},
+    {"href": "/blogs/guides/rogowski-coil-optical-ct-mv-retrofit-pakistan-2026-flexible-current-sensor-accuracy-class-wapda-pepco-metering-panel-buyer-guide", "text": "Rogowski coil retrofit guide", "corpus_day": 190, "verified": true},
+    {"href": "/blogs/guides/numerical-protection-relay-price-pakistan-2026-overcurrent-earth-fault-differential-distance-mv-hv-buyer-guide", "text": "numerical protection relay buyer guide", "corpus_day": 85, "verified": true},
+    {"href": "/blogs/guides/vcb-vacuum-circuit-breaker-rmu-price-pakistan-2026-11kv-mv-switchgear-indoor-buyer-guide", "text": "VCB & RMU buyer guide", "corpus_day": 79, "verified": true},
+    {"href": "/blogs/guides/energy-management-system-ems-iso-50001-pakistan-2026-neeca-energy-audit-smart-metering-sub-metering-wapda-tariff-buyer-guide", "text": "EMS guide", "corpus_day": 153, "verified": true}
+  ],
+  "internal_links_total": 5,
+  "internal_links_broken": 0,
+  "shopify_push_status": "PENDING — HTTP 403 (cloud IP blocked)",
+  "cluster": "HV/MV Metering & Instrument Transformers D3/3",
+  "cluster_complete": true
+}
