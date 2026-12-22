@@ -1,0 +1,62 @@
+{
+  "day": 197,
+  "date": "2026-12-22",
+  "handle": "emergency-shutdown-esd-panel-fire-and-gas-cause-and-effect-matrix-price-pakistan-2026-sil-2-safety-plc-shutdown-valve-buyer-guide",
+  "blog_id": "89971589186",
+  "title": "Emergency Shutdown (ESD) Panel & Fire and Gas Integration Price Pakistan 2026 — Cause and Effect Matrix, SIL 2 Safety PLC, Shutdown Valves, Hardwired Trips: Buyer Guide, 7 Mistakes, PKR Price Ranges",
+  "summary_html": "Buyer guide to emergency shutdown (ESD) panels and fire and gas integration in Pakistan 2026: cause and effect matrix, SIL 2 safety PLC, shutdown valves, hardwired trips, indicative PKR ranges, 7 procurement mistakes and a 10-point checklist. Includes a 6-question FAQ.",
+  "tags": [
+    "ESD",
+    "Emergency Shutdown",
+    "Fire and Gas",
+    "Cause and Effect Matrix",
+    "SIL 2",
+    "Safety PLC",
+    "Pakistan 2026"
+  ],
+  "schema_types": [
+    "Article",
+    "FAQPage"
+  ],
+  "faq_count": 6,
+  "internal_links_total": 8,
+  "shopify_push_status": "PENDING — cncelectric.myshopify.com blocked by network policy (HTTP 403 via agent proxy)",
+  "cluster": "Gas Detection & Fire-and-Gas Safety / Hazardous Area D3/3",
+  "next": {
+    "D198": "Industrial UPS / DC power supply for safety systems (cluster follow-on)"
+  },
+  "internal_links": [
+    {
+      "href": "/blogs/guides/atex-explosion-proof-electrical-equipment-price-pakistan-2026-zone-1-zone-2-ex-rated-motor-junction-box-oil-gas-chemical-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/ex-p-pressurized-enclosure-purge-system-price-pakistan-2026-zone-1-zone-2-analyser-shelter-control-panel-purge-time-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/fire-alarm-panel-price-pakistan-2026-addressable-conventional-fire-detection-system-psqca-nbcp-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/fire-suppression-system-price-pakistan-2026-fm200-co2-wet-sprinkler-deluge-system-psqca-nbcp-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/fixed-gas-detection-system-fire-and-gas-controller-price-pakistan-2026-lel-h2s-catalytic-infrared-detector-2oo3-voting-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/industrial-safety-relay-emergency-stop-price-pakistan-2026-sil-plc-dual-channel-category-4-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/intrinsic-safety-barrier-zener-barrier-galvanic-isolator-price-pakistan-2026-ex-ia-ex-ib-4-20ma-loop-zone-0-zone-1-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/opcua-scada-software-pakistan-2026-iec-62541-industrial-pc-iiot-gateway-factory-cyber-security-buyer-guide",
+      "verified_in_repo_corpus": true
+    }
+  ]
+}
