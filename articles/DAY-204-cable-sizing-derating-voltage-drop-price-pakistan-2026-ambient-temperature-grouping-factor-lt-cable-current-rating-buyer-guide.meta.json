@@ -1,0 +1,60 @@
+{
+  "day": 204,
+  "date": "2026-12-30",
+  "handle": "cable-sizing-derating-voltage-drop-price-pakistan-2026-ambient-temperature-grouping-factor-lt-cable-current-rating-buyer-guide",
+  "blog_id": "89971589186",
+  "title": "Cable Sizing, Derating and Voltage Drop Price Pakistan 2026 — Ambient Temperature, Grouping Factor and LT Cable Current Rating: Buyer Guide, 7 Mistakes, PKR Price Ranges",
+  "summary_html": "Buyer guide to LT cable sizing in Pakistan 2026: current rating, ambient temperature and grouping derating, voltage drop, short-circuit check, indicative PKR ranges, 7 mistakes and a 10-point checklist. Includes a 6-question FAQ.",
+  "tags": [
+    "Cable Sizing",
+    "Derating",
+    "Voltage Drop",
+    "LT Cable",
+    "Pakistan 2026"
+  ],
+  "schema_types": [
+    "Article",
+    "FAQPage"
+  ],
+  "faq_count": 6,
+  "internal_links_total": 8,
+  "shopify_push_status": "PENDING — cncelectric.myshopify.com blocked by network policy (HTTP 403 via agent proxy)",
+  "cluster": "Cable Installation",
+  "next": {
+    "D205": "TBD"
+  },
+  "internal_links": [
+    {
+      "href": "/blogs/guides/cable-tray-price-pakistan-2026-ladder-tray-perforated-tray-industrial-cable-management-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/electrical-design-software-load-calculation-pakistan-2026-cable-sizing-short-circuit-kvar-lesco-load-application-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/underground-cable-trench-duct-bank-route-marker-warning-tape-price-pakistan-2026-cable-cover-tile-sand-bedding-depth-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/lt-armoured-cable-xlpe-price-pakistan-2026-swa-3-5-core-4-core-185mm2-300mm2-wapda-nepra-specification-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/lt-pvc-flexible-cable-house-wiring-price-pakistan-2026-twin-earth-flexible-cord-wapda-approved-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/cable-pulling-laying-equipment-price-pakistan-2026-cable-roller-pulling-winch-grip-drum-jack-lubricant-bending-radius-tension-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/cable-lug-crimp-tool-price-pakistan-2026-hydraulic-mechanical-compression-crimper-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/cable-tray-earthing-bonding-price-pakistan-2026-earth-continuity-jumper-bonding-strap-copper-tape-ladder-tray-buyer-guide",
+      "verified_in_repo_corpus": true
+    }
+  ]
+}
