@@ -1,0 +1,60 @@
+{
+  "day": 206,
+  "date": "2027-01-01",
+  "handle": "lt-cable-testing-before-energising-price-pakistan-2026-insulation-resistance-continuity-megger-phase-sequence-buyer-guide",
+  "blog_id": "89971589186",
+  "title": "LT Cable Testing Before Energising Price Pakistan 2026 \u2014 Insulation Resistance, Continuity, Megger and Phase Sequence: Buyer Guide, 7 Mistakes, PKR Price Ranges",
+  "summary_html": "Buyer guide to LT cable testing before energising in Pakistan 2026: insulation resistance, continuity, phase sequence, megger choice, indicative PKR ranges, 7 mistakes and a 10-point checklist. Includes a 6-question FAQ.",
+  "tags": [
+    "Cable Testing",
+    "Insulation Resistance",
+    "Megger",
+    "Phase Sequence",
+    "Pakistan 2026"
+  ],
+  "schema_types": [
+    "Article",
+    "FAQPage"
+  ],
+  "faq_count": 6,
+  "internal_links_total": 8,
+  "shopify_push_status": "PENDING \u2014 cncelectric.myshopify.com blocked by network policy (HTTP 403 via agent proxy)",
+  "cluster": "Cable Installation",
+  "next": {
+    "D207": "TBD"
+  },
+  "internal_links": [
+    {
+      "href": "/blogs/guides/DAY-126-electrical-safety-testing-commissioning-pakistan-2026-pat-testing-loop-impedance-rcd-test-insulation-resistance-megger-continuity-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/DAY-187-cable-gland-price-pakistan-2026-m20-m25-m32-nickel-brass-nylon-ip68-panel-wiring-accessories-enclosure-thermal-management-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/DAY-199-cable-pulling-laying-equipment-price-pakistan-2026-cable-roller-pulling-winch-grip-drum-jack-lubricant-bending-radius-tension-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/DAY-204-cable-sizing-derating-voltage-drop-price-pakistan-2026-ambient-temperature-grouping-factor-lt-cable-current-rating-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/DAY-205-cable-identification-labelling-price-pakistan-2026-core-colour-marker-ferrule-cable-tag-label-printer-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/DAY-63-electrical-safety-testing-equipment-price-pakistan-2026-insulation-resistance-earth-rcd-pat-tester-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/DAY-90-motor-control-center-mcc-price-pakistan-2026-star-delta-dol-vfd-415v-industrial-switchboard-buyer-guide",
+      "verified_in_repo_corpus": true
+    },
+    {
+      "href": "/blogs/guides/DAY-99-hv-insulation-testing-megger-hipot-tester-price-pakistan-2026-2-5kv-5kv-ir-pi-ratio-transformer-cable-buyer-guide",
+      "verified_in_repo_corpus": true
+    }
+  ]
+}
